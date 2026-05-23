@@ -1,0 +1,17 @@
+Policy P-1001: Comprehensive health cover for family plans.
+Premium is Rs.18000/year. Covers hospitalization, day-care, and
+pre-existing diseases after 2-year waiting period.
+
+Claim C-2045: Cashless hospitalization request by customer
+Ravi Kumar at Apollo Hospital Chennai for cardiac procedure.
+Approved amount: Rs.2,50,000. Status: Approved.
+
+Policy P-1002: Motor vehicle insurance. Covers own-damage,
+third-party liability. No-claim bonus of 20% after 3 claim-free years.
+
+Claim C-2046: Vehicle accident claim by Priya Sharma.
+Damages estimated at Rs.45,000. Surveyor assessment pending.
+Deductible: Rs.5,000.
+
+Agent A-301: Senior relationship manager handling tier-1 customers.
+Renewal rate: 94%. Average portfolio: 120 policies.

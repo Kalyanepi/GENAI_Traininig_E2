@@ -1,0 +1,8 @@
+openai
+chromadb
+python-dotenv
+fastapi
+uvicorn
+httpx
+pydantic
+numpy

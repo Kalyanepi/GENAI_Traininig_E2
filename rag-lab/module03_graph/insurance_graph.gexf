@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-11">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="7" title="relation" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+      <attribute id="1" title="tier" type="string" />
+      <attribute id="2" title="product" type="string" />
+      <attribute id="3" title="premium" type="long" />
+      <attribute id="4" title="status" type="string" />
+      <attribute id="5" title="amount" type="long" />
+      <attribute id="6" title="renewal_rate" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Ravi Kumar" label="Ravi Kumar">
+        <attvalues>
+          <attvalue for="0" value="Customer" />
+          <attvalue for="1" value="Premium" />
+        </attvalues>
+      </node>
+      <node id="Priya Sharma" label="Priya Sharma">
+        <attvalues>
+          <attvalue for="0" value="Customer" />
+          <attvalue for="1" value="Standard" />
+        </attvalues>
+      </node>
+      <node id="P-1001" label="P-1001">
+        <attvalues>
+          <attvalue for="0" value="Policy" />
+          <attvalue for="2" value="Health" />
+          <attvalue for="3" value="18000" />
+        </attvalues>
+      </node>
+      <node id="P-1002" label="P-1002">
+        <attvalues>
+          <attvalue for="0" value="Policy" />
+          <attvalue for="2" value="Motor" />
+          <attvalue for="3" value="12000" />
+        </attvalues>
+      </node>
+      <node id="C-2045" label="C-2045">
+        <attvalues>
+          <attvalue for="0" value="Claim" />
+          <attvalue for="4" value="Approved" />
+          <attvalue for="5" value="250000" />
+        </attvalues>
+      </node>
+      <node id="C-2046" label="C-2046">
+        <attvalues>
+          <attvalue for="0" value="Claim" />
+          <attvalue for="4" value="Pending" />
+          <attvalue for="5" value="45000" />
+        </attvalues>
+      </node>
+      <node id="Agent-301" label="Agent-301">
+        <attvalues>
+          <attvalue for="0" value="Agent" />
+          <attvalue for="6" value="0.94" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Ravi Kumar" target="P-1001" id="0">
+        <attvalues>
+          <attvalue for="7" value="HOLDS_POLICY" />
+        </attvalues>
+      </edge>
+      <edge source="Ravi Kumar" target="C-2045" id="1">
+        <attvalues>
+          <attvalue for="7" value="FILED_CLAIM" />
+        </attvalues>
+      </edge>
+      <edge source="Priya Sharma" target="P-1002" id="2">
+        <attvalues>
+          <attvalue for="7" value="HOLDS_POLICY" />
+        </attvalues>
+      </edge>
+      <edge source="Priya Sharma" target="C-2046" id="3">
+        <attvalues>
+          <attvalue for="7" value="FILED_CLAIM" />
+        </attvalues>
+      </edge>
+      <edge source="C-2045" target="P-1001" id="4">
+        <attvalues>
+          <attvalue for="7" value="LINKED_TO_POLICY" />
+        </attvalues>
+      </edge>
+      <edge source="C-2046" target="P-1002" id="5">
+        <attvalues>
+          <attvalue for="7" value="LINKED_TO_POLICY" />
+        </attvalues>
+      </edge>
+      <edge source="Agent-301" target="P-1001" id="6">
+        <attvalues>
+          <attvalue for="7" value="MANAGES_POLICY" />
+        </attvalues>
+      </edge>
+      <edge source="Agent-301" target="P-1002" id="7">
+        <attvalues>
+          <attvalue for="7" value="MANAGES_POLICY" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

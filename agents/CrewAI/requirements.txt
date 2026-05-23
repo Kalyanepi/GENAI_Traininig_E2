@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+openai-swarm
+langgraph
+langchain-openai
+python-dotenv
+pydantic

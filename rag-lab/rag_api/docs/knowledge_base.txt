@@ -1,0 +1,12 @@
+FastAPI is a modern Python web framework for building APIs.
+It is based on standard Python type hints and supports async natively.
+FastAPI automatically generates OpenAPI documentation.
+Redis is an in-memory key-value store used for caching.
+Redis supports data structures like strings, hashes, lists, and sets.
+Redis TTL (Time-To-Live) allows automatic expiry of cached keys.
+Retrieval-Augmented Generation (RAG) combines retrieval with generation.
+RAG systems first retrieve relevant documents then generate answers.
+FAISS (Facebook AI Similarity Search) is used for fast vector retrieval.
+Server-Sent Events (SSE) allow servers to push data to clients.
+SSE uses a persistent HTTP connection and text/event-stream content type.
+SSE is simpler than WebSockets for one-way server-to-client streaming.

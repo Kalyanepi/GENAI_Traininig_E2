@@ -1,0 +1,12 @@
+{"ts": 1779441987.9810917, "event_type": "user_query", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"query": "Suggest a 3-day trip plan for Goa under ₹25000 for 2 people. Interests: Beaches, Food, Nightlife"}}
+{"ts": 1779441988.005745, "event_type": "itinerary_generation_time", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"itinerary_generation_time_s": 0.0058, "total_latency_s": 0.0217, "wall_time_s": 0.0244}}
+{"ts": 1779441988.0059013, "event_type": "assistant_response", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"summary": "Generated trip plan", "latency_s": 0.0244}}
+{"ts": 1779442000.4757385, "event_type": "user_query", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"query": "Suggest a 3-day trip plan for Delhi under ₹250000 for 2 people. Interests: Beaches, Food, Nightlife"}}
+{"ts": 1779442000.482829, "event_type": "itinerary_generation_time", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"itinerary_generation_time_s": 0.0017, "total_latency_s": 0.0053, "wall_time_s": 0.006}}
+{"ts": 1779442000.483219, "event_type": "assistant_response", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"summary": "Generated trip plan", "latency_s": 0.006}}
+{"ts": 1779442043.1243958, "event_type": "user_query", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"query": "Suggest a 3-day trip plan for Mumbai under ₹250000 for 2 people. Interests: Beaches, Food, Nightlife"}}
+{"ts": 1779442043.1315975, "event_type": "itinerary_generation_time", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"itinerary_generation_time_s": 0.0017, "total_latency_s": 0.0053, "wall_time_s": 0.006}}
+{"ts": 1779442043.1320863, "event_type": "assistant_response", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"summary": "Generated trip plan", "latency_s": 0.006}}
+{"ts": 1779442070.0457888, "event_type": "user_query", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"query": "Suggest a 3-day trip plan for Mumbai under ₹250000 for 2 people. Interests: Beaches, Food, Nightlife"}}
+{"ts": 1779442070.0529394, "event_type": "itinerary_generation_time", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"itinerary_generation_time_s": 0.0017, "total_latency_s": 0.0052, "wall_time_s": 0.006}}
+{"ts": 1779442070.0539079, "event_type": "assistant_response", "session_id": "7394e79c-594b-421c-b894-3420e8509299", "payload": {"summary": "Generated trip plan", "latency_s": 0.006}}

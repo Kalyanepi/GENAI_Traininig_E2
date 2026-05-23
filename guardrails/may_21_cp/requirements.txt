@@ -1,0 +1,16 @@
+openai
+langchain
+lanchain-openai
+langsmith
+deepval
+faiss-cpu
+tiktoken
+python-dotenv
+chromadb
+langchain-community
+python-dotenv
+fastapi
+uvicorn
+httpx
+pydantic
+numpy

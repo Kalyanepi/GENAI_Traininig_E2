@@ -1,0 +1,243 @@
+{
+
+============================================================
+INSURANCE CLAIMS WORKFLOW STARTING
+============================================================
+
+╭──────────────────────────────── 🚀 Crew Execution Started ─────────────────────────────────╮
+│                                                                                            │
+│  Crew Execution Started                                                                    │
+│  Name: crew                                                                                │
+│  ID: 1f21a1da-95f4-4776-8603-0d8d7db44cbe                                                  │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────── 📋 Task Started ──────────────────────────────────────╮
+│                                                                                            │
+│  Task Started                                                                              │
+│  Name: Process the following raw claim submitted by the customer:                          │
+│                                                                                            │
+│  Customer Name: John Carter                                                                │
+│  Policy Number: POL-2024-884321                                                            │
+│  Date of Incident: 2025-04-10                                                              │
+│  Type: Vehicle Accident                                                                    │
+│  Claimed Amount: $18,500                                                                   │
+│  Description: My car was hit from the rear at a traffic signal.                            │
+│  Documents Submitted: Yes                                                                  │
+│                                                                                            │
+│                                                                                            │
+│  Extract: claimant_name, policy_number, incident_date, incident_type, claimed_amount,      │
+│  description, supporting_documents_provided.                                               │
+│  ID: f84c1370-a252-407e-ae62-03f5066e0646                                                  │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────── 🤖 Agent Started ─────────────────────────────────────╮
+│                                                                                            │
+│  Agent: Claims Intake Specialist                                                           │
+│                                                                                            │
+│  Task: Process the following raw claim submitted by the customer:                          │
+│                                                                                            │
+│  Customer Name: John Carter                                                                │
+│  Policy Number: POL-2024-884321                                                            │
+│  Date of Incident: 2025-04-10                                                              │
+│  Type: Vehicle Accident                                                                    │
+│  Claimed Amount: $18,500                                                                   │
+│  Description: My car was hit from the rear at a traffic signal.                            │
+│  Documents Submitted: Yes                                                                  │
+│                                                                                            │
+│                                                                                            │
+│  Extract: claimant_name, policy_number, incident_date, incident_type, claimed_amount,      │
+│  description, supporting_documents_provided.                                               │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────── ✅ Agent Final Answer ───────────────────────────────────╮
+│                                                                                            │
+│  Agent: Claims Intake Specialist                                                           │
+│                                                                                            │
+│  Final Answer:                                                                             │
+│  ```json                                                                                   │
+│  {                                                                                         │
+│    "claimant_name": "John Carter",                                                         │
+│    "policy_number": "POL-2024-884321",                                                     │
+│    "incident_date": "2025-04-10",                                                          │
+│    "incident_type": "Vehicle Accident",                                                    │
+│    "claimed_amount": 18500,                                                                │
+│    "description": "My car was hit from the rear at a traffic signal.",                     │
+│    "supporting_documents_provided": true                                                   │
+│  }                                                                                         │
+│  ```                                                                                       │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────── 📋 Task Completion ────────────────────────────────────╮
+│                                                                                            │
+│  Task Completed                                                                            │
+│  Name: Process the following raw claim submitted by the customer:                          │
+│                                                                                            │
+│  Customer Name: John Carter                                                                │
+│  Policy Number: POL-2024-884321                                                            │
+│  Date of Incident: 2025-04-10                                                              │
+│  Type: Vehicle Accident                                                                    │
+│  Claimed Amount: $18,500                                                                   │
+│  Description: My car was hit from the rear at a traffic signal.                            │
+│  Documents Submitted: Yes                                                                  │
+│                                                                                            │
+│                                                                                            │
+│  Extract: claimant_name, policy_number, incident_date, incident_type, claimed_amount,      │
+│  description, supporting_documents_provided.                                               │
+│  Agent: Claims Intake Specialist                                                           │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────── 📋 Task Started ──────────────────────────────────────╮
+│                                                                                            │
+│  Task Started                                                                              │
+│  Name: Validate the structured claim JSON.                                                 │
+│  Rules:                                                                                    │
+│  1. claimed_amount <= 50000                                                                │
+│  2. incident_date within last 90 days                                                      │
+│  3. supporting_documents_provided == True                                                  │
+│  4. Detect fraud indicators.                                                               │
+│  ID: 5d29ff46-fa76-4b74-ab85-e90aaff133c3                                                  │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────── 🤖 Agent Started ─────────────────────────────────────╮
+│                                                                                            │
+│  Agent: Claims Validation Analyst                                                          │
+│                                                                                            │
+│  Task: Validate the structured claim JSON.                                                 │
+│  Rules:                                                                                    │
+│  1. claimed_amount <= 50000                                                                │
+│  2. incident_date within last 90 days                                                      │
+│  3. supporting_documents_provided == True                                                  │
+│  4. Detect fraud indicators.                                                               │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────── ✅ Agent Final Answer ───────────────────────────────────╮
+│                                                                                            │
+│  Agent: Claims Validation Analyst                                                          │
+│                                                                                            │
+│  Final Answer:                                                                             │
+│  {                                                                                         │
+│    "is_valid": false,                                                                      │
+│    "failed_rules": [                                                                       │
+│      "incident_date within last 90 days"                                                   │
+│    ],                                                                                      │
+│    "fraud_risk_score": 0,                                                                  │
+│    "notes": "The incident date '2025-04-10' is not within the last 90 days from today,     │
+│  indicating a policy compliance breach. Claimed amount and supporting documents meet       │
+│  requirements. No immediate fraud indicators detected."                                    │
+│  }                                                                                         │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────── 📋 Task Completion ────────────────────────────────────╮
+│                                                                                            │
+│  Task Completed                                                                            │
+│  Name: Validate the structured claim JSON.                                                 │
+│  Rules:                                                                                    │
+│  1. claimed_amount <= 50000                                                                │
+│  2. incident_date within last 90 days                                                      │
+│  3. supporting_documents_provided == True                                                  │
+│  4. Detect fraud indicators.                                                               │
+│  Agent: Claims Validation Analyst                                                          │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────── 📋 Task Started ──────────────────────────────────────╮
+│                                                                                            │
+│  Task Started                                                                              │
+│  Name: Review validation report and issue final decision.                                  │
+│  Approve if valid and fraud score < 4.                                                     │
+│  Pending if fraud score 4-6.                                                               │
+│  Reject otherwise.                                                                         │
+│  ID: 34c40f3c-4ce3-4bba-ba53-778dfc03d1db                                                  │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────── 🤖 Agent Started ─────────────────────────────────────╮
+│                                                                                            │
+│  Agent: Claims Approval Officer                                                            │
+│                                                                                            │
+│  Task: Review validation report and issue final decision.                                  │
+│  Approve if valid and fraud score < 4.                                                     │
+│  Pending if fraud score 4-6.                                                               │
+│  Reject otherwise.                                                                         │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────── ✅ Agent Final Answer ───────────────────────────────────╮
+│                                                                                            │
+│  Agent: Claims Approval Officer                                                            │
+│                                                                                            │
+│  Final Answer:                                                                             │
+│  {                                                                                         │
+│    "decision": "Rejected",                                                                 │
+│    "reason": "The claim is invalid because the incident date '2025-04-10' is not within    │
+│  the last 90 days, violating policy compliance. Despite a low fraud risk score, validity   │
+│  rules are not met.",                                                                      │
+│    "next_steps": "Notify the claimant about the rejection due to non-compliance with the   │
+│  incident date requirement. Advise them to review policy terms for future claims."         │
+│  }                                                                                         │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────── 📋 Task Completion ────────────────────────────────────╮
+│                                                                                            │
+│  Task Completed                                                                            │
+│  Name: Review validation report and issue final decision.                                  │
+│  Approve if valid and fraud score < 4.                                                     │
+│  Pending if fraud score 4-6.                                                               │
+│  Reject otherwise.                                                                         │
+│  Agent: Claims Approval Officer                                                            │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+============================================================
+FINAL RESULT
+============================================================
+{
+  "decision": "Rejected",
+  "reason": "The claim is invalid because the incident date '2025-04-10' is not within the last 90 days, violating policy compliance. Despite a low fraud risk score, validity rules are not met.",
+  "next_steps": "Notify the claimant about the rejection due to non-compliance with the incident date requirement. Advise them to review policy terms for future claims."
+}
+╭───────────────────────────────────── Crew Completion ──────────────────────────────────────╮
+│                                                                                            │
+│  Crew Execution Completed                                                                  │
+│  Name: crew                                                                                │
+│  ID: 1f21a1da-95f4-4776-8603-0d8d7db44cbe                                                  │
+│  Final Output: {                                                                           │
+│    "decision": "Rejected",                                                                 │
+│    "reason": "The claim is invalid because the incident date '2025-04-10' is not within    │
+│  the last 90 days, violating policy compliance. Despite a low fraud risk score, validity   │
+│  rules are not met.",                                                                      │
+│    "next_steps": "Notify the claimant about the rejection due to non-compliance with the   │
+│  incident date requirement. Advise them to review policy terms for future claims."         │
+│  }                                                                                         │
+│                                                                                            │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────── Tracing Status ──────────────────────────────────────╮
+│                                                                                            │
+│  Info: Tracing is disabled.                                                                │
+│                                                                                            │
+│  To enable tracing, do any one of these:                                                   │
+│  • Set tracing=True in your Crew/Flow code                                                 │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file                             │
+│  • Run: crewai traces enable                                                               │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+}

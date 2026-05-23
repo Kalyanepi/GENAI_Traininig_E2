@@ -1,0 +1,41 @@
+﻿1. Build a multi-agent cybersecurity incident response system using OpenAI Swarm with agent handoffs.
+2. Create these agents:
+* Security Triage Agent
+* Threat Intelligence Agent
+* Malware Analysis Agent
+* Log Analysis Agent
+* Incident Commander Agent
+3. Triage Agent should receive alerts and delegate work to specialist agents.
+4. Threat Intelligence Agent should analyze IP reputation, country risk, and failed logins.
+5. Malware Analysis Agent should inspect suspicious files like .exe and .scr.
+6. Log Analysis Agent should evaluate login behavior, timestamps, and DB access activity.
+7. Incident Commander Agent should combine all findings and generate the final severity + action report.
+8. Test using:
+
+
+[
+  {
+    "alert_id": "ALT-9001",
+    "ip": "185.220.101.45",
+    "failed_logins": 37,
+    "country": "RU",
+    "db_access": true,
+    "downloaded_file": "invoice.exe"
+  },
+  {
+    "alert_id": "ALT-9002",
+    "ip": "10.0.4.22",
+    "failed_logins": 2,
+    "country": "US",
+    "db_access": false,
+    "downloaded_file": "report.pdf"
+  },
+  {
+    "alert_id": "ALT-9003",
+    "ip": "103.77.192.88",
+    "failed_logins": 12,
+    "country": "CN",
+    "db_access": true,
+    "downloaded_file": "patch_update.scr"
+  }
+]
